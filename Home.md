@@ -13,3 +13,9 @@ Snowbot is a simple IRC bot, written entirely in C, that allows performing some 
 * __.save, .load__: These commands save your user settings (as determined by nickname) into a file and load it back. These settings are also saved automatically when you disconnect from the server and loaded whenever requested, but it's always better to save manually in case the bot crashes (in which case no automatic saving will be performed).
 
 * __.set__: This command allows you to modify your user settings on an invididual basis. You can either change the value of a setting (.set name value), get the current value of a setting (.set name) or get a list of all the settings currently available (.set).
+
+## Settings
+
+* __wmode__: Show temperatures in Celsius (0) or Fahrenheit (1).
+
+* __cityid__: Default city ID for .owm and .owf commands. If set, you will be to get weather data without specifying that city. To get the city ID for your city, ask .owm for your city and note the number in parentheses. Don't enter the hash (#) sign when entering the number here.
