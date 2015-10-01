@@ -6,9 +6,11 @@ Snowbot is a simple IRC bot, written entirely in C, that allows performing some 
 
 * __.owm__: Retrieves current weather from openweathermap.org and responds with a message detailing the data. Location can be set as a ZIP code (12345), a city name (Moscow), combined with a country code (Moscow,RU) or an OpenWeatherMap city ID (#524901).
 
-* __.owf__: Retrieves a short-term forecast from openweathermap.org. By default, data for the nearest 48 hours is shown. The "hr" field shows the hours in UTC, the "°C" / "°F" field shows the temperature and the "sp" field shows special statuses (rain, snow, thunder), with small and capital letters indicating the severity.
+* __.owf__: Retrieves a short-term (3 hour step) forecast from openweathermap.org. By default, data for the nearest 48 hours is shown. The "hr" field shows the hours in UTC, the "°C" / "°F" field shows the temperature, the "wd" field shows the wind speed (in meters per second, with colors if it is too high) and the "sp" field shows special statuses (rain, snow, thunder), with small and capital letters indicating the severity.
 
-* __.w\_c, .w\_f__: Changes the temperature units returned by .owm and .owf commands to Celsius and Fahrenheit, respectively. The default setting is Celsius.
+* __.owl__: Retrieves a long-term (1 day step) forecast from openweathermap.org. By default, data for the nearest 7 days is shown. The "d#" field shows the date, the "°C" / "°F" field shows the temperature (yellow = day, blue = night), the "wd" field shows the wind speed and "sp" shows special statuses.
+
+* __.w\_c, .w\_f__: Changes the temperature units returned by .owm, .owf and .owl commands to Celsius and Fahrenheit, respectively. The default setting is Celsius.
 
 * __.save, .load__: These commands save your user settings (as determined by nickname) into a file and load it back. These settings are also saved automatically when you disconnect from the server and loaded whenever requested, but it's always better to save manually in case the bot crashes (in which case no automatic saving will be performed).
 
