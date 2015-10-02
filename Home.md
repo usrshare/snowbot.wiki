@@ -12,6 +12,8 @@ Snowbot is a simple IRC bot, written entirely in C, that allows performing some 
 
 * __.w\_c, .w\_f__: Changes the temperature units returned by .owm, .owf and .owl commands to Celsius and Fahrenheit, respectively. The default setting is Celsius.
 
+* __.xr__: Either retrieves exchange rates for a number of currencies compared to the U.S. dollar (.xr EUR,RUB,BTC = rates for euro, ruble and bitcoin) or converts an amount from one currency to another (.xr 400 RUB USD = how much U.S. dollars is 400 Russian rubles?).
+
 * __.save, .load__: These commands save your user settings (as determined by nickname) into a file and load it back. These settings are also saved automatically when you disconnect from the server and loaded whenever requested, but it's always better to save manually in case the bot crashes (in which case no automatic saving will be performed).
 
 * __.set__: This command allows you to modify your user settings on an invididual basis. You can either change the value of a setting (.set name value), get the current value of a setting (.set name) or get a list of all the settings currently available (.set).
