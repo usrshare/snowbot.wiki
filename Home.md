@@ -1,4 +1,10 @@
-Snowbot is a simple IRC bot, written entirely in C, that allows performing some simple operations. It is currently available under the terms of LGPLv3 (or later), due to direct inclusion of libircclient's source code.
+snowbot is a simple IRC bot, written entirely in C, that allows performing some simple operations. Its source code is available under the terms of the MIT license.
+
+## Functions
+
+Upon launch, the bot connects to an IRC server (with a password, if necessary) and joins a list of specified channels. When in a channel, it will react to both public and private commands.
+
+The bot also listens for URLs in messages. If the URL is longer than 40 characters, it will shorten the URL using the v.gd service and respond with a shorter URL.
 
 ## Commands
 
