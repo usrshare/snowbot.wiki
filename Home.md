@@ -20,6 +20,10 @@ The bot also listens for URLs in messages. If the URL is longer than 40 characte
 
 * __.xr__: Either retrieves exchange rates for a number of currencies compared to the U.S. dollar (.xr EUR,RUB,BTC = rates for euro, ruble and bitcoin) or converts an amount from one currency to another (.xr 400 RUB USD = how much U.S. dollars is 400 Russian rubles?).
 
+* __.cv__: Converts between different measurements. Common metric and US customary units are included (for example, .cv 1 mi km). Has a special case for heights in feet/inches (e.g. .cv 5'11 cm).
+
+* __.su__: Shortens URLs seen in channels. Either use no parameters to receive the last URL seen, or input a piece of the URL to search through the last 20 URLs seen. Uses the http://v.gd public shortening service.
+
 * __.sug__: Adds a "derail suggestion". Whenever a single user is sending too many consecutive messages, this bot may insert a random suggestion in attempt to derail the conversation towards a different topic. The bot stores up to 32 suggestions, each up to 140 bytes long, and each suggestion is deleted after one use.
 
 * __.save, .load__: These commands save your user settings (as determined by nickname) into a file and load it back. These settings are also saved automatically when you disconnect from the server and loaded whenever requested, but it's always better to save manually in case the bot crashes (in which case no automatic saving will be performed).
