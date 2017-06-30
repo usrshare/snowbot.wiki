@@ -16,6 +16,8 @@ The bot also listens for URLs in messages. If the URL is longer than 40 characte
 
 * __.owl__: Retrieves a long-term (1 day step) forecast from openweathermap.org. By default, data for the nearest 7 days is shown. The "d#" field shows the date, the "°C" / "°F" field shows the temperature (yellow = day, blue = night), the "wd" field shows the wind speed and "sp" shows special statuses.
 
+* __.owm\_s__: Uses openweathermap.org to look up cities by name, returns their city ID numbers, names, rough coordinates and basic weather conditions. Useful for determining which city ID to use. (To avoid flooding the channel, results are always sent as private messages.)
+
 * __.w\_c, .w\_f__: Changes the temperature units returned by .owm, .owf and .owl commands to Celsius and Fahrenheit, respectively. The default setting is Celsius.
 
 * __.xr__: Either retrieves exchange rates for a number of currencies compared to the U.S. dollar (.xr EUR,RUB,BTC = rates for euro, ruble and bitcoin) or converts an amount from one currency to another (.xr 400 RUB USD = how much U.S. dollars is 400 Russian rubles?).
