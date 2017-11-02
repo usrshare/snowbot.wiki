@@ -37,3 +37,9 @@ The bot also listens for URLs in messages. If the URL is longer than 40 characte
 * __wmode__: Show temperatures in Celsius (0) or Fahrenheit (1).
 
 * __cityid__: Default city ID for .owm and .owf commands. If set, you will be to get weather data without specifying that city. To get the city ID for your city, ask .owm for your city and note the number in parentheses. Don't enter the hash (#) sign when entering the number here.
+
+* __color\_scheme__: Choose out of several different color scheme for the weather-related commands:
+
+* * 0: a bright color scheme, best suited for dark backgrounds.
+* * 1: a dark color scheme, best suited for bright backgrounds.
+* * 2: a monochrome color scheme, should work the same on both.
