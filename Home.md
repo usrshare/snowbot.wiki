@@ -10,7 +10,14 @@ The bot also listens for URLs in messages. If the URL is longer than 40 characte
 
 * __.startp__: Enables paste mode. All further private messages will be interpreted as lines of text to be added to a paste file. To finish typing a paste file, send a message consisting of a single dot "." . The resulting text will be uploaded to pastebin.org, and the link returned in response.
 
-* __.owm__: Retrieves current weather from openweathermap.org and responds with a message detailing the data. Location can be set as a ZIP / postal code (**@12345**), a city name (**Moscow**), combined with a country code (**Moscow RU** or **@101000 RU**) or an OpenWeatherMap city ID (#524901). City names containing a space have to be either quoted (**"Los Angeles"**) or escaped (**St.\ Petersburg**).
+* __.owm__: Retrieves current weather from openweathermap.org and responds with a message detailing the data. Location can be set as:
+
+  - a ZIP / postal code (`@12345`), optionally combined with a country code (`@101000 RU`)
+  - a city name (`Moscow`), optionally combined with a country code (`Moscow RU`)
+  - a combination of latitude and longitude, separated with a space (`55.75 37.61`), where negative values are used for west and south
+  - or an OpenWeatherMap city ID (#524901).
+
+City names containing a space have to be either quoted (`"Los Angeles"`) or escaped (`St.\ Petersburg`).
 
 * __.owf__: Retrieves a short-term (3 hour step) forecast from openweathermap.org. By default, data for the nearest 48 hours is shown. The "hr" field shows the hours in UTC, the "°C" / "°F" field shows the temperature, the "wd" field shows the wind speed (in meters per second, with colors if it is too high) and the "sp" field shows special statuses (rain, snow, thunder), with small and capital letters indicating the severity.
 
